@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BrowserApp</string>
+    <string name="url_hint">Введите URL или поисковый запрос</string>
+    <string name="go">Перейти</string>
+    <string name="back">Назад</string>
+    <string name="forward">Вперёд</string>
+    <string name="refresh">Обновить</string>
+    <string name="home">Домой</string>
+    <string name="load_error">Ошибка загрузки: %1$s</string>
+</resources>
